@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL-NOONE COMPANY - Umra na Hijja</title>
+    <style>
+        :root {
+            --blue: #1e3a8a;
+            --red: #dc2626;
+            --yellow: #fbbf24;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: var(--white);
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23fbbf24' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--blue), var(--red));
+            color: var(--white);
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        /* Logo Styles */
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .anc-logo {
+            width: 80px;
+            height: 80px;
+            background: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 2rem;
+            color: var(--blue);
+            border: 4px solid var(--yellow);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .anc-logo::after {
+            content: "🕋";
+            position: absolute;
+            bottom: -5px;
+            right: -5px;
+            font-size: 1.5rem;
+            opacity: 0.3;
+        }
+
+        .company-name h1 {
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .company-name p {
+            font-size: 1.2rem;
+            color: var(--yellow);
+            font-weight: 600;
+        }
+
+        nav {
+            background: var(--blue);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 10px 20px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            background: var(--red);
+            border: 2px solid var(--yellow);
+        }
+
+        nav a:hover {
+            background: var(--yellow);
+            color: var(--blue);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .section {
+            background: var(--white);
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border: 3px solid var(--blue);
+            transition: all 0.3s ease;
+        }
+
+        .section:hover {
+            border-color: var(--red);
+            box-shadow: 0 8px 20px rgba(220, 38, 38, 0.15);
+        }
+
+        .section h2 {
+            color: var(--blue);
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 4px solid var(--yellow);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h3 {
+            color: var(--red);
+            margin: 1.5rem 0 1rem 0;
+            font-size: 1.5rem;
+            padding-left: 10px;
+            border-left: 4px solid var(--yellow);
+        }
+
+        .prayer-times {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .prayer-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            border: 3px solid var(--blue);
+            transition: all 0.3s ease;
+        }
+
+        .prayer-card:hover {
+            border-color: var(--red);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        .prayer-card h4 {
+            color: var(--blue);
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #fee2e2, #fef3c7);
+            padding: 1.5rem;
+            border-left: 6px solid var(--red);
+            margin: 1.5rem 0;
+            border-radius: 0 10px 10px 0;
+            border-top: 2px solid var(--yellow);
+            border-bottom: 2px solid var(--yellow);
+            border-right: 2px solid var(--yellow);
+        }
+
+        .dua-box {
+            background: linear-gradient(135deg, #dbeafe, #fef3c7);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin: 1.5rem 0;
+            font-style: italic;
+            border: 3px solid var(--blue);
+            transition: all 0.3s ease;
+        }
+
+        .dua-box:hover {
+            border-color: var(--red);
+            transform: scale(1.01);
+        }
+
+        .requirements-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .requirements-list li {
+            padding: 0.8rem 0;
+            border-bottom: 2px solid var(--yellow);
+            position: relative;
+            padding-left: 2rem;
+            font-size: 1.1rem;
+        }
+
+        .requirements-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--red);
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        .contact-info {
+            background: linear-gradient(135deg, #dbeafe, #fecaca);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-top: 1.5rem;
+            border: 3px solid var(--blue);
+        }
+
+        /* AL-NOONE Section with 4 colors */
+        .alnoone-section {
+            background: linear-gradient(135deg, var(--blue), var(--red));
+            color: var(--white);
+            padding: 2.5rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            border: 5px solid var(--yellow);
+        }
+
+        .alnoone-section h2 {
+            color: var(--yellow);
+            border-bottom: 4px solid var(--white);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .alnoone-section h3 {
+            color: var(--yellow);
+            border-left: 4px solid var(--white);
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .service-card {
+            background: var(--white);
+            color: var(--blue);
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            border: 3px solid var(--yellow);
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+            border-color: var(--red);
+        }
+
+        .service-card h4 {
+            color: var(--red);
+            margin-bottom: 0.5rem;
+        }
+
+        .alnoone-contact {
+            background: var(--yellow);
+            color: var(--blue);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-top: 2rem;
+            text-align: center;
+            border: 3px solid var(--white);
+        }
+
+        .alnoone-contact h3 {
+            color: var(--red);
+            border: none;
+            margin-bottom: 1rem;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: var(--red);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: bold;
+            border: 2px solid var(--blue);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--blue);
+            transform: translateY(-2px);
+        }
+
+        footer {
+            background: var(--blue);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+            border-top: 5px solid var(--yellow);
+        }
+
+        .arabic-text {
+            font-size: 1.3rem;
+            color: var(--blue);
+            font-weight: 600;
+            margin: 0.5rem 0;
+            font-family: 'Segoe UI', 'Traditional Arabic', serif;
+            padding: 0.5rem;
+            background: rgba(251, 191, 36, 0.2);
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        @media (max-width: 768px) {
+            .logo-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .company-name h1 {
+                font-size: 2rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 8px;
+            }
+
+            nav a {
+                width: 90%;
+                text-align: center;
+            }
+
+            .section {
+                padding: 1.5rem;
+            }
+
+            .prayer-times {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="anc-logo">ANC</div>
+            <div class="company-name">
+                <h1>AL-NOONE COMPANY</h1>
+                <p>Umra na Hijja - Mwongozo Kamili wa Msafiri</p>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#hijja">Hijja</a></li>
+            <li><a href="#umra">Umra</a></li>
+            <li><a href="#mahitaji">Mahitaji</a></li>
+            <li><a href="#manasik">Manasik</a></li>
+            <li><a href="#dua">Dua na Zikr</a></li>
+            <li><a href="#alnoone">AL-NOONE</a></li>
+            <li><a href="#mawasiliano">Mawasiliano</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Sehemu ya Hijja -->
+        <section id="hijja" class="section">
+            <h2>🕋 Hijja - Faradi ya Mara Moja</h2>
+            <div class="highlight">
+                <strong>Hijja ni moja ya nguzo za tano za Kiislamu</strong> na ni faradi kwa kila Muislamu aliye na uwezo wa kimwili na kiuchumi.
+            </div>
+            
+            <h3>Vipindi vya Hijja:</h3>
+            <p>Hijja hufanywa kati ya tarehe 8-12 Dhul Hijja (mwezi wa Hijja)</p>
+            
+            <h3>Hatua za Msingi za Hijja:</h3>
+            <ol>
+                <li><strong>Ihram:</strong> Kuvaa nguo za Ihram na kufanya niya</li>
+                <li><strong>Tawaf:</strong> Kuzunguka Kaaba saba mara</li>
+                <li><strong>Sa'i:</strong> Kukimbia kati ya Safa na Marwa mara saba</li>
+                <li><strong>Wuquf:</strong> Kuwa kwenye Arafat (tarehe 9 Dhul Hijja)</li>
+                <li><strong>Muzdalifah:</strong> Kulala usiku na kuchukua jiwe</li>
+                <li><strong>Rami:</strong> Kupiga jiwe Shetani</li>
+                <li><strong>Hadi:</strong> Kuchinja mnyama (kwa wenye uwezo)</li>
+                <li><strong>Tawaf wa Kutembea:</strong> Tawaf wa mwisho</li>
+            </ol>
+        </section>
+
+        <!-- Sehemu ya Umra -->
+        <section id="umra" class="section">
+            <h2>🌙 Umra - Sunnah ya Daima</h2>
+            <div class="highlight">
+                Umra ni ibada ya Sunnah inayofanywa kutoka nje ya msimu wa Hijja. Inaitwa pia "Hijja ndogo".
+            </div>
+            
+            <h3>Umra inajumuisha:</h3>
+            <ul>
+                <li>Kuvaa Ihram</li>
+                <li>Tawaf (saba mara)</li>
+                <li>Sa'i (Safa na Marwa)</li>
+                <li>Kunyoa nywele (Halaq au Taqsir)</li>
+            </ul>
+            
+            <div class="dua-box">
+                <strong>Dua ya Mwanzo wa Umra:</strong><br>
+                <div class="arabic-text">اللَّهُمَّ إِنِّي أُرِيدُ الْعُمْرَةَ فَيَسِّرْهَا لِي وَتَقَبَّلْهَا مِنِّي</div>
+                <em>"Allahumma inni uridul umrata fa yassirha li wa taqabbalha minni"</em><br>
+                <strong>Tafsiri:</strong> Ee Mungu, nataka kufanya Umra, ifanyie iwe rahisi na ikubali kwangu.
+            </div>
+        </section>
+
+        <!-- Mahitaji -->
+        <section id="mahitaji" class="section">
+            <h2>📋 Mahitaji ya Msafiri</h2>
+            
+            <h3>1. Mahitaji ya Kisheria:</h3>
+            <ul class="requirements-list">
+                <li>Passport (Cheti cha Utaifa)</li>
+                <li>Visa ya Saudi Arabia</li>
+                <li>Tikiti ya Ndesho</li>
+                <li>Hati ya Chanjo (Vaccination)</li>
+                <li>Insurance ya Safari</li>
+                <li>Peremende ya Mahram (kwa wanawake)</li>
+            </ul>
+
+            <h3>2. Mahitaji ya Kiibada:</h3>
+            <ul class="requirements-list">
+                <li>Kufunga niya (Qasd)</li>
+                <li>Uwezo wa kifedha</li>
+                <li>Umri wa miaka 12 na zaidi</li>
+                <li>Afya njema</li>
+            </ul>
+
+            <h3>3. Vifaa vya Msingi:</h3>
+            <div class="prayer-times">
+                <div class="prayer-card">
+                    <h4>🧕 Vaa</h4>
+                    <p>Ihram, nguo za ndani, viatu vyenye wazi</p>
+                </div>
+                <div class="prayer-card">
+                    <h4>📿 Vifaa vya Salaa</h4>
+                    <p>Sijada, Tasbih, Qibla</p>
+                </div>
+                <div class="prayer-card">
+                    <h4>💊 Tiba</h4>
+                    <p>Dawa za kawaida, plasta, Dettol</p>
+                </div>
+                <div class="prayer-card">
+                    <h4>📱 Mawasiliano</h4>
+                    <p>Simu, Charger, Adapter</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Manasik -->
+        <section id="manasik" class="section">
+            <h2>🎯 Maelezo ya Manasik</h2>
+            
+            <h3>Tawaf - Kuzunguka Kaaba:</h3>
+            <p>Kuanza kutoka Hajarul Aswad, kuzunguka saba mara, kila mzunguko ni takriban 45-100 meters. Unapaswa kumtawaza Allah na kusema dua mbalimbali.</p>
+            
+            <h3>Sa'i - Kukimbia Safa na Marwa:</h3>
+            <p>Kuanzia Safa kwenda Marwa ni mzunguko mmoja, kurudi ni mzunguko wa pili. Jumla ni saba mazunguko.</p>
+            
+            <h3>Wuquf - Arafat:</h3>
+            <div class="highlight">
+                <strong>Arafat ni moyo wa Hijja</strong> - Kuwa kwenye Arafat tarehe 9 Dhul Hijja toka adhuhuri mpaka magharibi ni muhimu sana.
+            </div>
+        </section>
+
+        <!-- Dua na Zikr -->
+        <section id="dua" class="section">
+            <h2>📿 Dua na Zikr Muhimu</h2>
+            
+            <div class="dua-box">
+                <h4>Talbiya:</h4>
+                <div class="arabic-text">لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيْكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيْكَ لَكَ</div>
+            </div>
+
+            <div class="dua-box">
+                <h4>Dua ya Tawaf:</h4>
+                <div class="arabic-text">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</div>
+            </div>
+
+            <div class="dua-box">
+                <h4>Dua ya Arafat:</h4>
+                <div class="arabic-text">لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيْكَ لَهُ</div>
+                <p>Ni bora kusema dua mbalimbali na kutubu dhambi zako.</p>
+            </div>
+        </section>
+
+        <!-- AL-NOONE COMPANY Section -->
+        <section id="alnoone" class="alnoone-section">
+            <h2>✈️ AL-NOONE COMPANY</h2>
+            <p style="text-align: center; font-size: 1.2rem; margin-bottom: 1.5rem;">
+                <strong>Kampuni ya Kuaminika kwa Usafiri wa Mahujaji</strong>
+            </p>
+            
+            <h3>🔷 Huduma Zetu:</h3>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h4>🎫 Tikiti za Ndege</h4>
+                    <p>Tikiti za kwenda na kurudi - Jeddah/Riyadh</p>
+                </div>
+                <div class="service-card">
+                    <h4>🏨 Malazi</h4>
+                    <p>Hoteli karibu na Masjidil Haraam na Masjidil Nabawi</p>
+                </div>
+                <div class="service-card">
+                    <h4>🚌 Usafiri wa Ndani</h4>
+                    <p>Basi za kupitia Makkah, Madina na sehemu muhimu</p>
+                </div>
+                <div class="service-card">
+                    <h4>🍽️ Walakula</h4>
+                    <p>Chakula cha kila siku (Breakfast, Lunch & Dinner)</p>
+                </div>
+                <div class="service-card">
+                    <h4>👨‍🏫 Mwongozo</h4>
+                    <p>Sheikh na mwalimu anayesimamia manasik</p>
+                </div>
+                <div class="service-card">
+                    <h4>📋 Mikopo</h4>
+                    <p>Msaada katika kupata visa na hati muhimu</p>
+                </div>
+            </div>
+
+            <div class="alnoone-contact">
+                <h3>📞 Wasiliana Nasi:</h3>
+                <p style="margin: 0.8rem 0;"><strong>📱 Simu:</strong> 0685649087 | +255 777 123 456</p>
+                <p style="margin: 0.8rem 0;"><strong>📧 Email:</strong> info@alnoone.co.tz | alnoonehajj@gmail.com</p>
+                <p style="margin: 0.8rem 0;"><strong>📍 Ofisi:</strong> Mwanjelwa, Mbeya - Karibu na Msikiti Mkuu</p>
+                <p style="margin: 0.8rem 0;"><strong>⏰ Siku za Kazi:</strong> Ijumaa - Jumamosi: 8AM - 6PM</p>
+                
+                <div class="social-links">
+                    <a href="https://instagram.com/mr_noone" target="_blank">📷 Instagram: @mr_noone</a>
+                </div>
+            </div>
+
+            <div style="background: var(--white); color: var(--blue); padding: 1.5rem; border-radius: 10px; margin-top: 1.5rem; border: 3px solid var(--yellow);">
+                <h4 style="color: var(--red); margin-bottom: 0.5rem;">💰 Bei Maalum:</h4>
+                <p style="margin: 0.5rem 0;"><strong>Umra Package:</strong> Tsh 3,500,000 (kuja na kurudi)</p>
+                <p style="margin: 0.5rem 0;"><strong>Hijja Package:</strong> Tsh 8,500,000 (kuja na kurudi + malazi)</p>
+                <p style="margin: 0.5rem 0; font-style: italic;"><em>Pia tunatoa mipangilio ya kifedha ya malipo kidogo kidogo</em></p>
+            </div>
+        </section>
+
+        <!-- Mawasiliano -->
+        <section id="mawasiliano" class="section">
+            <h2>📞 Mawasiliano ya Dharura</h2>
+            <div class="contact-info">
+                <h3>Nchini Saudi Arabia:</h3>
+                <p>📞 Dharura: 999</p>
+                <p>📞 Kikosi cha Kupambana na Moto: 998</p>
+                <p>📞 Polisi: 999</p>
+                
+                <h3>Ubalozi wa Tanzania (Riyadh):</h3>
+                <p>📞 Simu: +966 11 454 2340</p>
+                <p>📧 Barua pepe: riyadh@tanzania.go.tz</p>
+                
+                <h3>Ubalozi wa Tanzania (Jeddah):</h3>
+                <p>📞 Simu: +966 12 651 2345</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 <strong>AL-NOONE COMPANY</strong> - Umra na Hijja. Allah akufikishe salama! 🤲</p>
+        <p style="margin-top: 0.5rem;">Wasiliana: 0685649087 | Instagram: @mr_noone</p>
+    </footer>
+</body>
+</html>
